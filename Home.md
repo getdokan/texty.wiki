@@ -1,1 +1,7 @@
-Welcome to the texty wiki!
+Welcome to the texty Docs!
+
+## Gateway Settings
+
+- [Twilio](https://github.com/weDevsOfficial/texty/wiki/Twilio)
+- [Vonage](https://github.com/weDevsOfficial/texty/wiki/Vonage)
+- [Plivo](https://github.com/weDevsOfficial/texty/wiki/Plivo)
