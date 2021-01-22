@@ -8,7 +8,7 @@ Get the **Auth ID** and **Auth Token**.
 
 ## From Number
 
-To send SMS, you need a valid **From** phone number. To do so, go to the phone number section and buy a phone number.
+To send SMS, you need a valid **From** phone number. To do so, go to the [phone number](https://console.plivo.com/active-phone-numbers/) section and buy a phone number.
 
 ![Phone Number](https://d.pr/hDiB7V+)
 
